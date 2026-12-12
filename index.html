@@ -2801,7 +2801,39 @@ Since the true ratio is exactly 3.2, and that is a rational number, then we can 
     });
 </script>
 </div>
+</section>
 <br><br>
+<section style="margin:12px" id="ancient_sphere_volume_formula" itemprop="assesses" itemscope itemtype="https://schema.org/DefinedTerm">
+<meta itemprop="name" content="Traditional volume of a sphere formula">
+<h3 itemprop="description">The volume of a sphere is commonly approximated as pi4r³ / 3.</h3>
+<br>
+<p itemprop="description">In the traditional approach, they took a hemisphere of radius = r, inscribed in a cylinder of radius = r and height = r, sliced them horizontally, and compared their horizontal slices at an arbitrary height h above the base:</p>
+<ul style="margin:6px" itemprop="description">
+    <li>Cylinder cross-section: A full circle of radius r at any height.</li>
+	<li>Hemisphere cross-section: A horizontal cut at height h produces a circle of radius √(r² - h²).</li>
+	​<li>Subtracting the hemisphere slice from the cylinder slice leaves a ring.</li>
+</ul>
+<br>
+<p itemprop="description">​Because the area of the remaining ring at every level mostly matched the cross-sectional area of an upside down cone with the same radius and height, the leftover space between the cylinder and the hemisphere was treated mathematically as a cone. 
+Since they calculated a cone's volume as base × height / 3, the hemisphere was calculated as the cylinder minus that cone:
+With base = pi × r² and height = r, that gives pi × r³ × 2/3 for the hemisphere and pi × r³ × 4/3 for the full sphere.</p>
+<br>
+<p itemprop="disambiguatingDescription">Where Zero Thickness Bends the Picture
+<br>
+Although the leftover volume between the cylinder and the hemisphere was mathematically treated like a cone, visually it does not look like a cone at all — the curved dome wall bends inward rather than tapering along a straight cone slope.
+<br>
+Traditional geometry bridges that gap using Cavalieri's principle, which states that equal cross-sectional area at every level necessarily means equal volume. 
+<br>
+But that equivalence rests heavily on the abstract concept of zero thickness: slices are infinitely thin planes, boundaries have zero width, and points of contact or overhang vanish in the limit. 
+<br>
+Once we introduce any thickness greater than 0 — even arbitrarily close to zero — that clean picture shifts. Slices carry real thickness, boundaries form finite bands or contact spans rather than zero-width lines, and small offsets or overhang margins matter. 
+<br><br>
+Enclosing slices in disks looks like an airtight overestimate that backs up the classical bound, yet there are catches: 
+<br>
+Under non-zero thickness conditions, band overhangs, and tiny offsets or alignment shifts complicate pure geometric containment. 
+<br>
+More importantly, the cylinder acts as an intermediate reference between the sphere and the cube baseline. An exhaustion overestimate built from disks necessarily results in a relative underestimate of the cylinder. That can flip a nominal sphere overestimate into an underestimate against the cube baseline.</p>
+<br>
 <div itemprop="subjectOf" itemscope itemtype="http://schema.org/VideoObject">
 						<meta itemprop="name" content="The sphere experiment 2">
 						<div itemprop="about" itemscope itemtype="https://schema.org/Dataset">
@@ -2852,7 +2884,6 @@ Since the true ratio is exactly 3.2, and that is a rational number, then we can 
 					<meta itemprop="description" content="Physical liquid displacement measurements using a golf ball and a 5ml nominal capacity syringe to test the Core Geometric System™ sphere volume formula.">
 					<span style="margin:12px" itemprop="description">The physical experiment was done with a nominal 5 ml syringe. Its real volume is about 10% larger.</span>
 	</div>
-</section>
 <br><br><br><br>
 <aside itemprop="offers" itemscope itemtype="https://schema.org/Offer" style="border: 2px solid red; padding: 10px" id="sphere-surface">
 <p style="margin:6px">Advertisement</p>
@@ -3301,7 +3332,7 @@ The volume of a cone equals the quarter of a cylinder with an equal radius and i
 <meta itemprop="name" content="Traditional volume of a pyramid formula">
 <h3 itemprop="description">The volume of a cone or a pyramid is commonly approximated as base × height / 3. While that is a reasonable rounding, the exact ratio is 1 / √8.</h3>
 <br>
-<p itemprop="disambiguatingDescription">A common method aiming to prove the pyramid volume formula "V = base × height / 3" involves dissecting a cube into three pyramids. Here’s how it’s typically presented:</p>
+<p itemprop="description">A common method aiming to prove the pyramid volume formula "V = base × height / 3" involves dissecting a cube into three pyramids. Here’s how it’s typically presented:</p>
 <br>
 <figure class="imgbox" itemprop="image" itemscope itemtype="https://schema.org/ImageObject">
     <img class="center-fit" src="cubeDissection.jpeg" alt="Cube dissection">
@@ -7714,7 +7745,26 @@ Hence, the convergence toward ~3.14d is not a discovery of the pi, not even a we
     <br>
 	  <span itemprop="description"><strong>The volume of a sphere is defined by comparing it to a cube, since that is the base of volume calculation. The volume of a sphere equals the cubic value of the square root of its cross-sectional area, just like a cube.</strong></span>
 	<br><br><br>
-	  <span itemprop="disambiguatingDescription"><strong>The widely used V = 4 / 3 × pi × radius³ formula was approximated by comparing a hemisphere to the difference between the approximate volume a cone and a circumscribed cylinder. That is a very exaggerated, distortion-based comparison that discards the difference between the straight slant height of a cone and the curvature of a sphere, resulting in a very rough underestimate.</strong></span>
+	  <span itemprop="disambiguatingDescription">In the classical setup, they took a hemisphere of radius = r, inscribed in a cylinder of radius = r and height = r, sliced them horizontally, and compared their horizontal slices at an arbitrary height h above the base:
+<br>
+- Cylinder cross-section: A full circle of radius r at any height. 
+<br>
+​- Hemisphere cross-section: A horizontal cut at height h produces a circle of radius √(r² - h²). 
+<br>
+​- Subtracting the hemisphere slice from the cylinder slice leaves a ring. 
+<br>
+​Because the area of the remaining ring at every level mostly matched the cross-sectional area of an upside down cone with the same radius and height, the leftover space between the cylinder and the hemisphere was treated mathematically as a cone. 
+Since they calculated a cone's volume as base × height / 3, the hemisphere was calculated as the cylinder minus that cone:
+With base = pi × r² and height = r, that gives pi × r³ × 2/3 for the hemisphere and pi × r³ × 4/3 for the full sphere. 
+<br>
+Although the leftover volume between the cylinder and the hemisphere was mathematically treated like a cone, visually it does not look like a cone at all — the curved dome wall bends inward rather than tapering along a straight cone slope.
+Traditional geometry bridges that gap using Cavalieri's principle, which states that equal cross-sectional area at every level necessarily means equal volume. But that equivalence rests heavily on the abstract concept of zero thickness: slices are infinitely thin planes, boundaries have zero width, and points of contact or overhang vanish in the limit. 
+Once we introduce any thickness greater than 0 — even arbitrarily close to zero — that clean picture shifts. Slices carry real thickness, boundaries form finite bands or contact spans rather than zero-width lines, and small offsets or overhang margins matter. 
+<br>
+Enclosing slices in disks looks like an airtight overestimate that backs up the classical bound, yet there are catches: 
+Under non-zero thickness conditions, band overhangs, and tiny offsets or alignment shifts complicate pure geometric containment. 
+More importantly, the cylinder acts as an intermediate reference between the sphere and the cube baseline. An exhaustion overestimate built from disks necessarily results in a relative underestimate of the cylinder. That can flip a nominal sphere overestimate into an underestimate against the cube baseline.
+</span>
 	</a>
   </div>
 <br><br><br>
