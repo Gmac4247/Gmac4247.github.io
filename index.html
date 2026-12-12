@@ -115,7 +115,7 @@
 </div>
 <main itemscope itemtype="https://schema.org/LearningResource https://schema.org/MathSolver" id="cgs">
 <meta itemprop="name" content="Core Geometric System ™">
-<meta itemprop="dateModified" content="2026-12-11T22:39:29+01:00">
+<meta itemprop="dateModified" content="2026-12-12T18:05:29+01:00">
 <meta itemprop="accessMode" content="mathOnVisual">
 <meta itemprop="accessMode" content="textual">
 <meta itemprop="accessMode" content="visual">
@@ -2809,8 +2809,8 @@ Since the true ratio is exactly 3.2, and that is a rational number, then we can 
 <br>
 <p itemprop="description">In the traditional approach, they took a hemisphere of radius = r, inscribed in a cylinder of radius = r and height = r, sliced them horizontally, and compared their horizontal slices at an arbitrary height h above the base:</p>
 <ul style="margin:6px" itemprop="description">
-    <li>Cylinder cross-section: A full circle of radius r at any height.</li>
-	<li>Hemisphere cross-section: A horizontal cut at height h produces a circle of radius √(r² - h²).</li>
+    <li>Cylinder cross-section: A full circle of radius = r at any height.</li>
+	<li>Hemisphere cross-section: A horizontal cut at height h produces a circle of radius = √(r² - h²).</li>
 	​<li>Subtracting the hemisphere slice from the cylinder slice leaves a ring.</li>
 </ul>
 <br>
@@ -2818,9 +2818,9 @@ Since the true ratio is exactly 3.2, and that is a rational number, then we can 
 Since they calculated a cone's volume as base × height / 3, the hemisphere was calculated as the cylinder minus that cone:
 With base = pi × r² and height = r, that gives pi × r³ × 2/3 for the hemisphere and pi × r³ × 4/3 for the full sphere.</p>
 <br>
-<p itemprop="disambiguatingDescription">Where Zero Thickness Bends the Picture
+<h4>Where Zero Thickness Bends the Picture</h4>
 <br>
-Although the leftover volume between the cylinder and the hemisphere was mathematically treated like a cone, visually it does not look like a cone at all — the curved dome wall bends inward rather than tapering along a straight cone slope.
+<p itemprop="disambiguatingDescription">Although the leftover volume between the cylinder and the hemisphere was mathematically treated like a cone, visually it does not look like a cone at all — the curved dome wall bends inward rather than tapering along a straight cone slope.
 <br>
 Traditional geometry bridges that gap using Cavalieri's principle, which states that equal cross-sectional area at every level necessarily means equal volume. 
 <br>
@@ -2832,7 +2832,7 @@ Enclosing slices in disks looks like an airtight overestimate that backs up the 
 <br>
 Under non-zero thickness conditions, band overhangs, and tiny offsets or alignment shifts complicate pure geometric containment. 
 <br>
-More importantly, the cylinder acts as an intermediate reference between the sphere and the cube baseline. An exhaustion overestimate built from disks necessarily results in a relative underestimate of the cylinder. That can flip a nominal sphere overestimate into an underestimate against the cube baseline.</p>
+More importantly, the cylinder acts as an intermediate reference between the sphere and the cube baseline. <strong>An exhaustion overestimate built from disks necessarily results in a relative underestimate of the cylinder. That can flip a nominal sphere overestimate into an underestimate against the cube baseline.</strong></p>
 <br>
 <div itemprop="subjectOf" itemscope itemtype="http://schema.org/VideoObject">
 						<meta itemprop="name" content="The sphere experiment 2">
@@ -2884,6 +2884,7 @@ More importantly, the cylinder acts as an intermediate reference between the sph
 					<meta itemprop="description" content="Physical liquid displacement measurements using a golf ball and a 5ml nominal capacity syringe to test the Core Geometric System™ sphere volume formula.">
 					<span style="margin:12px" itemprop="description">The physical experiment was done with a nominal 5 ml syringe. Its real volume is about 10% larger.</span>
 	</div>
+</section>
 <br><br><br><br>
 <aside itemprop="offers" itemscope itemtype="https://schema.org/Offer" style="border: 2px solid red; padding: 10px" id="sphere-surface">
 <p style="margin:6px">Advertisement</p>
@@ -7654,6 +7655,32 @@ document.getElementById('frustum-cone-height').addEventListener('input', updateF
 <br><br><br>
   <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
     <meta itemprop="position" content="3">
+    <a class="rounded-button" href="#circumference" itemprop="item">
+      <h3 itemprop="name">Circumference = 6.4 × radius</h3>
+    <br>
+	  <span itemprop="description"><strong>The circumference of a circle is derived algebraically from its area by subtracting a circle with a radius smaller than the radius of the actual circle by the virtual thickness of the circumference — which distinguishes it from the rest of the circle —, and dividing the difference by that thickness.</strong>
+		  <br><br>
+		  Take a circle with radius = r. (A = 3.2r²).
+		  <br><br>
+		  Let x represent the virtual thickness of the circumference.
+		  <br>
+		  Subtract an inner circle with radius = r - x, 
+		  <br>
+		  (A = 3.2(r - x)²) to generate the boundary region entity.
+		  <br><br>
+		  As x approaches 0, the difference between the areas of the ring representing the circumference and a rectangle with sides equal to the length and the thickness of the circumference becomes negligible.
+		  <br><br>
+		  The length of the two shorter sides of the rectangle is x.
+		  <br><br>
+		  The length of the two longer sides is the area of the rectangle divided by x. 
+		  <br>
+		  C=( 3.2 × radius² - 3.2 × ( radius - x )² ) / x
+		  <br><br>
+		  The length of the circumference approaches 6.4 × radius as its thickness approaches 0.
+	</span>
+<br><br><br>
+  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+    <meta itemprop="position" content="4">
     <a class="rounded-button" href="#pi" itemprop="item">
       <h3 itemprop="name">Refute of the mathematical constant pi≈3.14...</h3>
     <br>
@@ -7707,32 +7734,6 @@ The floor of Archimedes’ “upper limit” approaches the ceiling of the lower
 Hence, the convergence toward ~3.14d is not a discovery of the pi, not even a well-defined limit, but an artifact of forcing a construction that has already become geometrically impossible.</strong></span>
 	</a>
   </div>
-<br><br><br>
-  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-    <meta itemprop="position" content="4">
-    <a class="rounded-button" href="#circumference" itemprop="item">
-      <h3 itemprop="name">Circumference = 6.4 × radius</h3>
-    <br>
-	  <span itemprop="description"><strong>The circumference of a circle is derived algebraically from its area by subtracting a circle with a radius smaller than the radius of the actual circle by the virtual thickness of the circumference — which distinguishes it from the rest of the circle —, and dividing the difference by that thickness.</strong>
-		  <br><br>
-		  Take a circle with radius = r. (A = 3.2r²).
-		  <br><br>
-		  Let x represent the virtual thickness of the circumference.
-		  <br>
-		  Subtract an inner circle with radius = r - x, 
-		  <br>
-		  (A = 3.2(r - x)²) to generate the boundary region entity.
-		  <br><br>
-		  As x approaches 0, the difference between the areas of the ring representing the circumference and a rectangle with sides equal to the length and the thickness of the circumference becomes negligible.
-		  <br><br>
-		  The length of the two shorter sides of the rectangle is x.
-		  <br><br>
-		  The length of the two longer sides is the area of the rectangle divided by x. 
-		  <br>
-		  C=( 3.2 × radius² - 3.2 × ( radius - x )² ) / x
-		  <br><br>
-		  The length of the circumference approaches 6.4 × radius as its thickness approaches 0.
-	  </span>
 	<br><br><br>
 	  <span itemprop="disambiguatingDescription"><strong>The widely used pi≈3.14... is an artifact of a fundamentally flawed theoretical approximate. It was approximated by assuming that the circumference rests in between the theoretical maximum perimeter of the inscribed polygon and the minimum of the circumscribed polygon.</strong></span>
 	</a>
@@ -7745,11 +7746,13 @@ Hence, the convergence toward ~3.14d is not a discovery of the pi, not even a we
     <br>
 	  <span itemprop="description"><strong>The volume of a sphere is defined by comparing it to a cube, since that is the base of volume calculation. The volume of a sphere equals the cubic value of the square root of its cross-sectional area, just like a cube.</strong></span>
 	<br><br><br>
-	  <span itemprop="disambiguatingDescription">In the classical setup, they took a hemisphere of radius = r, inscribed in a cylinder of radius = r and height = r, sliced them horizontally, and compared their horizontal slices at an arbitrary height h above the base:
+	  <span itemprop="disambiguatingDescription">The volume of a sphere is commonly approximated as pi4r³ / 3.
 <br>
-- Cylinder cross-section: A full circle of radius r at any height. 
+In the traditional approach, they took a hemisphere of radius = r, inscribed in a cylinder of radius = r and height = r, sliced them horizontally, and compared their horizontal slices at an arbitrary height h above the base:
 <br>
-​- Hemisphere cross-section: A horizontal cut at height h produces a circle of radius √(r² - h²). 
+- Cylinder cross-section: A full circle of radius = r at any height. 
+<br>
+​- Hemisphere cross-section: A horizontal cut at height h produces a circle of radius = √(r² - h²). 
 <br>
 ​- Subtracting the hemisphere slice from the cylinder slice leaves a ring. 
 <br>
@@ -7763,7 +7766,7 @@ Once we introduce any thickness greater than 0 — even arbitrarily close to zer
 <br>
 Enclosing slices in disks looks like an airtight overestimate that backs up the classical bound, yet there are catches: 
 Under non-zero thickness conditions, band overhangs, and tiny offsets or alignment shifts complicate pure geometric containment. 
-More importantly, the cylinder acts as an intermediate reference between the sphere and the cube baseline. An exhaustion overestimate built from disks necessarily results in a relative underestimate of the cylinder. That can flip a nominal sphere overestimate into an underestimate against the cube baseline.
+More importantly, the cylinder acts as an intermediate reference between the sphere and the cube baseline. <strong>An exhaustion overestimate built from disks necessarily results in a relative underestimate of the cylinder. That can flip a nominal sphere overestimate into an underestimate against the cube baseline.</strong>
 </span>
 	</a>
   </div>
@@ -7771,7 +7774,7 @@ More importantly, the cylinder acts as an intermediate reference between the sph
 <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
     <meta itemprop="position" content="6">
     <a class="rounded-button" href="#cone" itemprop="item">
-      <h3 itemprop="name">Volume of a Cone = 3.2 × radius² × height / √8</h3>
+      <h3 itemprop="name">Volume of a Cone or a Pyramid = base × height / √8</h3>
     <br>
 	  <span itemprop="description"><strong>The volume of a cone can be calculated by algebraically comparing the volume of a vertical quadrant of a cone with equal radius and height to an octant sphere with equal radius, through a quadrant cylinder.</strong>
 	  <br><br>
