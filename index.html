@@ -115,7 +115,7 @@
 </div>
 <main itemscope itemtype="https://schema.org/LearningResource https://schema.org/MathSolver" id="cgs">
 <meta itemprop="name" content="Core Geometric System ™">
-<meta itemprop="dateModified" content="2026-12-12T18:33:29+01:00">
+<meta itemprop="dateModified" content="2026-12-12T19:13:29+01:00">
 <meta itemprop="accessMode" content="mathOnVisual">
 <meta itemprop="accessMode" content="textual">
 <meta itemprop="accessMode" content="visual">
@@ -7784,9 +7784,15 @@ More importantly, the cylinder acts as an intermediate reference between the sph
 		<br><br><br>
 	  <span itemprop="disambiguatingDescription">The volume of a cone or a pyramid is commonly approximated as base × height / 3. While that is a reasonable rounding, the exact ratio is 1 / √8. 
 		  <br><br>
-		  A common method aiming to prove the V = base × height / 3 formula involves dissecting a cube into three pyramids.</span>
-		<br><br><br>
-	  <span itemprop="disambiguatingDescription"><strong>The cube has 8 vertices, each pyramid has 5. Three pyramids have 3 × 5 = 15 in total. Each vertex of a real physical cube is a point that can't be split into 3 points without duplicating. The other way around, 3 vertices of the pyramids can't be merged into 1 without distortion. If we dissect the cube, we need to designate each shared vertex to be a part of either one pyramid, or another. The volume of each pyramid is exactly a third of the cube, but with a height shorter than the cube's edge, or base smaller than its square value.</strong></span>
+		  A common method aiming to prove the V = base × height / 3 formula involves dissecting a cube into three pyramids. Imagine dividing the cube into three square pyramids, each with:
+<br>
+- base: one face of the cube, so the base area is the square value of e,
+<br>
+- height: the edge of the cube, ( e ), since the apex of each pyramid is the cube’s vertex opposite the base, depending on the dissection.
+<br>
+Choose one vertex of the cube as the apex. Form three pyramids, each with this apex and a base on one of the three faces adjacent to that vertex. Each pyramid has a base area of the square value of e, and height ( e ) (the distance from the apex to the base plane).
+<br>
+Volume of each pyramid: V(pyramid) = e² × e / 3 = e³ / 3 Since there are three pyramids, their total volume is e³. This equals the cube’s volume, suggesting the one third factor is correct.<strong>The cube has 8 vertices, each pyramid has 5. Three pyramids have 3 × 5 = 15 in total. Each vertex of a real physical cube is a point that can't be split into 3 points without duplicating. The other way around, 3 vertices of the pyramids can't be merged into 1 without distortion. If we dissect the cube, we need to designate each shared vertex to be a part of either one pyramid, or another. The volume of each pyramid is exactly a third of the cube, but with a height shorter than the cube's edge, or base smaller than its square value.</strong></span>
 	</a>
   </div>
 <br><br><br>
