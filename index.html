@@ -2522,7 +2522,8 @@ Since the true ratio is exactly 3.2, and that is a rational number, then we can 
 <br><br>
 <div itemprop="subjectOf" itemscope itemtype="https://schema.org/Dataset">
 				<h5 itemprop="name">Empirical Circumference Measurement Data</h5>
-				<meta itemprop="description" content="The circumference of a 1979 Dutch 2 1/2 G coin with a diameter of 29 mm measured about 93 mm on a ruler with a thin paper strip.">
+				<br>
+	<meta itemprop="description" content="The circumference of a 1979 Dutch 2 1/2 G coin with a diameter of 29 mm measured about 93 mm on a ruler with a thin paper strip.">
 				<div itemprop="creator" itemscope itemtype="https://schema.org/Person">
 				<meta itemprop="familyName" content="Gaál">
 				<meta itemprop="givenName" content="Sándor">
@@ -2538,48 +2539,52 @@ Since the true ratio is exactly 3.2, and that is a rational number, then we can 
 				<meta itemprop="acquireLicensePage" content="https://basic-geometry.pages.dev/privacy-policy">
 				<meta itemprop="measurementTechnique" content="A paper strip was wrapped around a coin carefully, without stretching. One end was held firmly against the coin, while the opposite end was folded outward and adjusted until the strip covered the circumference without a visible gap or overlap. The distance from the fixed end to the fold was measured on a ruler after the strip was unwrapped.">
 				<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-					<span itemprop="name">Diameter of the coin</span>:
+					<span itemprop="name"><b>Diameter of the coin</b></span>:
 					<span itemprop="value">29</span>
 					<span itemprop="unitText">mm</span>
 					<meta itemprop="unitCode" content="MMT">
 						<br><br>
-					<span itemprop="description">The diameter of the coin measured with a ruler matches the specification of the issuer.</span>
+					<span itemprop="description"><em>The diameter of the coin measured with a ruler matches the specification of the issuer.</em></span>
 				</div>
 		<br><br>
 				<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-					<span itemprop="name">Thickness of the paper strip</span>:
+					<span itemprop="name"><b>Thickness of the paper strip</b></span>:
 					<span itemprop="minValue">0.08333</span> -
 					<span itemprop="maxValue">0.1</span>
 					<span itemprop="unitText">mm</span>
 					<meta itemprop="unitCode" content="MMT">
 					<br><br>
-					<span itemprop="description">Measured with a ruler by stacking 10 and 12 layers of the paper.</span>
+					<span itemprop="description"><i>Measured with a ruler by stacking 10 and 12 layers of the paper.</i></span>
 				</div>
 	<br><br>
 				<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-					<span itemprop="name">Length of the paper strip</span>:
+					<span itemprop="name"><b>Length of the paper strip</b></span>:
 					<span itemprop="value">93.1</span>
 					<span itemprop="unitText">mm</span>
 					<meta itemprop="minValue" content="93">
 					<meta itemprop="maxValue" content="93.25">
 					<meta itemprop="unitCode" content="MMT">
 	<br><br>
-					<span itemprop="description">The ruler was graduated in millimeters. After adjusting the outward fold to eliminate visible gaps and overlaps, the paper-strip length appeared slightly greater than 93 mm but less than 93.25 mm. The best visual estimate was 93.1 mm. This estimate reflects interpolation between millimeter graduations rather than a measurement with 0.1 mm instrument resolution.</span>
+					<span itemprop="description"><i>The ruler was graduated in millimeters. After adjusting the outward fold to eliminate visible gaps and overlaps, the paper-strip length appeared slightly greater than 93 mm but less than 93.25 mm. The best visual estimate was 93.1 mm. This estimate reflects interpolation between millimeter graduations rather than a measurement with 0.1 mm instrument resolution.</i></span>
 				</div>
 		<br><br>
 				<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-					<span itemprop="name">Thickness-corrected estimate of coin circumference</span>:
+					<span itemprop="name"><b>Thickness-corrected estimate of coin circumference</b></span>:
 					<span itemprop="value">92.807</span>
 					<span itemprop="unitText">mm</span>
 						<br><br>
 					<meta itemprop="maxValue" content="93.25">
 					<meta itemprop="minValue" content="92.363">
 					<meta itemprop="unitCode" content="MMT">
-					<span itemprop="description">The value is calculated by dividing the measured length of the paper strip by the quarter of the sum of its minimum and maximum thickness added to the radius of the coin, and multiplying the result by the radius of the coin: (93.1/(14.5+((1/12+1/10)/4)))×14.5
-		<br><br>
-						The minimum value (92.363 mm) is calculated by dividing the minimum measured length of the paper strip by its maximum thickness added to the radius of the coin, and multiplying the result by the radius of the coin: (93/(14.5+0.1))×14.5
+					<span itemprop="description"><i>The value is calculated by dividing the measured length of the paper strip by the quarter of the sum of its minimum and maximum thickness added to the radius of the coin, and multiplying the result by the radius of the coin: 
 						<br>
-						The maximum value (93.25 mm) is determined by the maximum measured length of the paper strip.</span>
+						(93.1 mm / (14.5 mm + ((1/12 mm + 1/10 mm) / 4))) × 14.5 mm
+		<br><br>
+						The minimum value is calculated by dividing the minimum measured length of the paper strip by its maximum thickness added to the radius of the coin, and multiplying the result by the radius of the coin: 
+						<br>
+						(93 mm / (14.5 mm + 0.1 mm)) × 14.5 mm ≈ 92.363 mm 
+						<br><br>
+						The maximum value is determined by the maximum measured length of the paper strip: 93.25 mm</i></span>
 				</div>
 			</div>
 	<br><br>
@@ -2599,11 +2604,13 @@ Since the true ratio is exactly 3.2, and that is a rational number, then we can 
         <mrow><msup><mtext>radius</mtext><mn>2</mn></msup></mrow>
       </mfrac>
 	<mo>=</mo>
-      <mn>3.2</mn>      
+      <mn>3.2</mn>
+		<mo>(</mo>
       <mo>&#x2248;</mo>
       <mn>3.14</mn>
       <mo>&#x2248;</mo>
       <mtext>pi</mtext>
+		<mo>)</mo>
     </mrow>
   </math>
 </div>
